@@ -1,4 +1,4 @@
-# **Blueprint Table**: ANY Planks, Blue Dye, Paper
+## **Blueprint Table**: ANY Planks, Blue Dye, Paper
 ![blueprint table](https://i.imgur.com/iVKeBDH.png)
 
 **Decayed Workbench**: Warped Planks + Nether Bricks
