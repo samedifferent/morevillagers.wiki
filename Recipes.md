@@ -1,19 +1,19 @@
 ## **Blueprint Table**: ANY Planks, Blue Dye, Paper
 ![blueprint table](https://i.imgur.com/iVKeBDH.png)
 
-**Decayed Workbench**: Warped Planks + Nether Bricks
+## **Decayed Workbench**: Warped Planks + Nether Bricks
 ![decayed workbench](https://i.imgur.com/AtmFvlB.png)
 
-**Forestry Bench**: ANY Leaves + ANY Planks + ANY Logs
+## **Forestry Bench**: ANY Leaves + ANY Planks + ANY Logs
 ![forestry bench](https://i.imgur.com/FhGi3xX.png)
 
-**Gardening Table**: ANY Planks + ANY Flowers
+## **Gardening Table**: ANY Planks + ANY Flowers
 ![gardening table](https://i.imgur.com/4EG9r93.png)
 
-**Hunting Post**: ANY Logs + Leather + Arrow
+## **Hunting Post**: ANY Logs + Leather + Arrow
 ![hunting post](https://i.imgur.com/ig7YUB8.png)
 
-**Oceanography Table**: Barrel + Paper + String
+## **Oceanography Table**: Barrel + Paper + String
 ![oceanography table](https://i.imgur.com/eUNoqdg.png)
 
 **Purpur Altar**: Purpur Blocks + End Stone
