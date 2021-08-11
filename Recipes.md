@@ -16,5 +16,8 @@
 ## **Oceanography Table**: Barrel + Paper + String
 ![oceanography table](https://i.imgur.com/eUNoqdg.png)
 
-**Purpur Altar**: Purpur Blocks + End Stone
+## **Purpur Altar**: Purpur Blocks + End Stone
 ![purpur altar](https://i.imgur.com/p7XUqmq.png)
+
+## **Mining Bench**: Stone + Iron Pickaxe + 
+![mining bench](https://i.imgur.com/n7GfYGT.png)
