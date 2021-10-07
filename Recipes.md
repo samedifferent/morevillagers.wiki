@@ -19,5 +19,5 @@
 ## **Purpur Altar**: Purpur Blocks + End Stone
 ![purpur altar](https://i.imgur.com/p7XUqmq.png)
 
-## **Mining Bench**: Stone + Iron Pickaxe + 
+## **Mining Bench**: Stone + Iron Pickaxe + Raw Iron
 ![mining bench](https://i.imgur.com/n7GfYGT.png)
